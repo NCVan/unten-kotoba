@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuruma Kotoba — Từ vựng lái xe ô tô ở Nhật</title>
+  <meta name="description" content="Gần 1.000 từ vựng học lái xe ô tô ở Nhật: biển báo có hình, cách đọc hiragana, nghĩa tiếng Việt, nhóm từ và flashcard.">
+  <link rel="icon" href="assets/signs/g-wakaba.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="column bar-inner">
+      <a class="brand" href="#/list" aria-label="Kuruma Kotoba, về danh sách từ vựng">
+        <svg class="brand-mark" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 230 L12 150 V10 L100 80 Z" fill="#f2c200"/><path d="M100 230 L188 150 V10 L100 80 Z" fill="#119a3f"/></svg>
+        <span class="brand-name">Kuruma Kotoba</span>
+        <span class="brand-ja" lang="ja">くるまことば</span>
+      </a>
+      <nav class="nav" aria-label="Màn hình">
+        <a href="#/list" data-route="list">Từ vựng</a>
+        <a href="#/groups" data-route="groups">Nhóm học <span class="nav-count" id="navGroupCount"></span></a>
+        <a href="#/cards" data-route="cards">Flashcard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="column" tabindex="-1">
+    <p class="loading">Đang tải từ vựng…</p>
+  </main>
+
+  <footer class="foot column">
+    <p>Hình biển báo: Wikimedia Commons (phần lớn thuộc phạm vi công cộng, một số CC BY-SA 4.0) — danh sách đầy đủ ở <a href="assets/signs/CREDITS.json">CREDITS.json</a>. Biển có mã “g-” là hình vẽ minh họa đơn giản.</p>
+    <p>Nhóm từ và tiến độ học được lưu trong trình duyệt này. Dùng “Xuất / Nhập” ở màn hình Nhóm học để chuyển sang máy khác.</p>
+  </footer>
+
+  <div class="popover" id="popover" role="dialog" aria-label="Chọn nhóm" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
