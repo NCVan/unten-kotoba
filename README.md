@@ -87,3 +87,4 @@ Vào **Settings → Pages → Build and deployment → Source: Deploy from a bra
 ## Nguồn hình
 
 Biển báo lấy từ Wikimedia Commons: phần lớn thuộc phạm vi công cộng, 6 hình kết hợp biển chính + biển phụ theo CC BY-SA 4.0 (ghi trong `assets/signs/CREDITS.json`). Nội dung từ vựng nên đối chiếu thêm với giáo trình của trường lái (教本) trước khi thi.
+
