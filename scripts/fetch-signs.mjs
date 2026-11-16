@@ -46,7 +46,13 @@ for (const code of codes) {
     const r = await fetch(got.url, { headers: UA });
     const t = await r.text();
     if (r.ok && t.includes('<svg') && !t.includes('<html')) svg = t;
-    else { console.log('wait', code, r.status); await sleep(8000 * i); }
+    else {
+      // 429: làm theo Retry-After của Wikimedia (thường 600 giây), không gửi dồn
+      const ra = Number(r.headers.get('retry-after')) || 0;
+      const ms = Math.max(ra * 1000 + 5000, 8000 * i);
+      console.log('wait', code, r.status, Math.round(ms / 1000) + 's');
+      await sleep(ms);
+    }
   }
   if (!svg) { console.log('FAILED', code); continue; }
   // An toàn: bỏ script / handler nếu có (hình chỉ hiển thị qua <img>, nhưng vẫn làm sạch)
@@ -61,6 +67,6 @@ for (const code of codes) {
   };
   console.log('ok', code, credits[code].license);
   fs.writeFileSync(creditsPath, JSON.stringify(credits, null, 1));
-  await sleep(2500);
+  await sleep(5000);
 }
 fs.writeFileSync(creditsPath, JSON.stringify(credits, null, 1));
