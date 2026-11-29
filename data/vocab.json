@@ -1152,6 +1152,50 @@
         ["運転席", "うんてんせき", "Ghế lái"],
         ["後部座席", "こうぶざせき", "Ghế sau"]
       ]
+    },
+    {
+      "id": "bai2",
+      "ja": "第2課",
+      "kana": "だいにか",
+      "vi": "Bài 2",
+      "items": [
+        ["従う", "したがう", "Tuân theo, làm theo"],
+        ["前方", "ぜんぽう", "Phía trước"],
+        ["遠隔", "えんかく", "Từ xa", "", "Vd: 遠隔操作型小型車 – xe cỡ nhỏ điều khiển từ xa (robot giao hàng)"],
+        ["灯火", "とうか", "Đèn, ánh đèn (của đèn tín hiệu)"],
+        ["対面", "たいめん", "Đối diện, trước mặt", "", "Vd: 対面する信号 – đèn tín hiệu ở phía trước mặt"],
+        ["交通巡視員", "こうつうじゅんしいん", "Nhân viên tuần tra giao thông"],
+        ["小型車", "こがたしゃ", "Xe cỡ nhỏ"],
+        ["特定小型原動機付自転車", "とくていこがたげんどうきつきじてんしゃ", "Xe gắn máy loại nhỏ đặc định (xe scooter điện)"],
+        ["路面電車", "ろめんでんしゃ", "Tàu điện mặt đất (tram)"],
+        ["軽車両を除く", "けいしゃりょうをのぞく", "Trừ xe thô sơ (xe đạp...)"],
+        ["右折", "うせつ", "Rẽ phải"],
+        ["左折", "させつ", "Rẽ trái"],
+        ["直進", "ちょくしん", "Đi thẳng"],
+        ["地点", "ちてん", "Địa điểm, vị trí"],
+        ["引き返す", "ひきかえす", "Quay lại, đi ngược trở lại"],
+        ["停止位置", "ていしいち", "Vị trí dừng"],
+        ["スリップ", "すりっぷ", "Trượt bánh"],
+        ["転倒", "てんとう", "Ngã, đổ xe (xe máy, xe đạp)"],
+        ["予測", "よそく", "Dự đoán"],
+        ["一般原動機付自転車", "いっぱんげんどうきつきじてんしゃ", "Xe gắn máy thông thường", "", "Tên đúng theo luật là …自転車, không phải …自動車"],
+        ["左端", "ひだりはし", "Mép trái"],
+        ["信号機", "しんごうき", "Đèn tín hiệu giao thông"],
+        ["表示板", "ひょうじばん", "Bảng hiển thị, bảng thông báo"],
+        ["限りません", "かぎりません", "Không hẳn, chưa chắc", "", "Hay gặp trong đề: 〜とは限りません = không nhất thiết là ~"],
+        ["セパレート信号", "せぱれーとしんごう", "Đèn tín hiệu tách riêng theo làn/hướng"],
+        ["矢印信号", "やじるししんごう", "Đèn mũi tên"],
+        ["交通整理", "こうつうせいり", "Điều khiển giao thông (bằng đèn hoặc cảnh sát)"],
+        ["交差点", "こうさてん", "Giao lộ, ngã tư"],
+        ["うっかり", "うっかり", "Lơ đễnh, vô ý"],
+        ["追突", "ついとつ", "Đâm từ phía sau"],
+        ["歩車分離式信号", "ほしゃぶんりしきしんごう", "Đèn tín hiệu tách riêng người đi bộ và xe"],
+        ["スクランブル式交差点", "すくらんぶるしきこうさてん", "Giao lộ kiểu scramble (người đi bộ sang mọi hướng, kể cả đi chéo)"],
+        ["車両用信号", "しゃりょうようしんごう", "Đèn tín hiệu dành cho xe"],
+        ["歩行者用信号", "ほこうしゃようしんごう", "Đèn tín hiệu dành cho người đi bộ"],
+        ["見切り発進の禁止", "みきりはっしんのきんし", "Cấm xuất phát vội (chạy trước khi đèn chuyển xanh)", "", "Viết đúng là 発進 (xuất phát), không phải 発信 (gửi tín hiệu)"],
+        ["残存歩行者", "ざんぞんほこうしゃ", "Người đi bộ còn sót lại trên đường/vạch sang đường"]
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Kuruma Kotoba — くるまことば
 
-Web tĩnh học từ vựng lái xe ô tô ở Nhật cho người Việt: **959 từ, 24 chủ đề**, trong đó 128 từ có hình biển báo.
+Web tĩnh học từ vựng lái xe ô tô ở Nhật cho người Việt: **995 từ, 25 chủ đề**, trong đó 128 từ có hình biển báo.
 Mỗi từ có chữ Nhật, cách đọc hiragana và nghĩa tiếng Việt.
 
 - **Từ vựng**: danh sách đầy đủ, tìm kiếm bằng tiếng Nhật / hiragana / katakana / tiếng Việt (gõ có dấu hoặc không dấu), lọc theo chủ đề, nghe phát âm, bấm vào biển báo để phóng to.
